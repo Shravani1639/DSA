@@ -1,14 +1,9 @@
 class Solution(object):
     def plusOne(self, digits):
-        for i in range(len(digits) - 1, -1, -1):
+        result = 0
+        for num in digits:
+            result = result * 10 + num
+        final = result + 1
+        return list(map(int, str(final)))
 
-            if digits[i] + 1 != 10:
-                digits[i] += 1
-                return digits
-            
-            digits[i] = 0
-
-            if i == 0:
-                return [1] + digits
-                
         
