@@ -1,14 +1,12 @@
 class Solution(object):
     def removeElement(self, nums, val):
-        seen = {}
-        k = 0
+        i = 0
         for num in nums:
             if num == val:
-                continue
+                continue 
             else:
-                nums[k]=num
-                k = k+1
-                seen[num]=True
-        return k
-        
+                nums[i] = num
+                i = i+1
+        return i
+
         
