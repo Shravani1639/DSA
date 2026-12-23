@@ -1,11 +1,14 @@
-class Solution:
-    def moveZeroes(self, nums: List[int]) -> None:
-        left = 0
-        for right in range(len(nums)):
-            if nums[right] != 0:
-                nums[right],nums[left] = nums[left],nums[right]
-                left = left+1
+class Solution(object):
+    def moveZeroes(self,nums):
+        n = len(nums)
+        count = 0
+        for i in range(n):
+            if nums[i] != 0:
+                nums[count] = nums[i]
+                count = count+1
+        for i in range(count,n):
+            nums[i] = 0
+            i = i+1
         return nums
 
-        
         
